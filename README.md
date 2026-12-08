@@ -1,16 +1,17 @@
-## Hi there 👋
+# Alex Wen
 
-<!--
-**alexgiwen/alexgiwen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent builder in China running a multi-agent AI production system every day.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Novel production pipeline** — a 300-chapter long-form fiction workflow where different AI models handle outlining, drafting, consistency checks, review and polishing, with human-in-the-loop decisions.
+- **AI video workbench** — a node-based production canvas for scripting, storyboarding, first frames and video generation, with an agent that lays out the pipeline from a single idea.
+- **Mechanical-engineering content** — a public account that turns mechanisms (linkages, gears, bearings, universal joints) into visual explainers, combining AI-generated imagery with engineering accuracy.
+
+## How I work
+
+I build with coding agents daily and evaluate models side by side in real production: tool-use reliability in long multi-step tasks, Chinese-language quality, multimodal generation, and engineering-domain accuracy. My current bottleneck is fragmentation — coding, real-time research, image/voice generation and publishing live in separate tools with separate quotas — so I'm especially interested in unified agent stacks with a shared usage pool.
+
+## Interests
+
+AI agents · multi-model orchestration · mechanical engineering · content tooling
